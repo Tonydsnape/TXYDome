@@ -1,0 +1,7 @@
+{
+  "name": "com.txydome.fixedmath",
+  "version": "1.0.0",
+  "displayName": "TXYDome Fixed Math",
+  "description": "Integer-only Q32.32 math for deterministic simulation.",
+  "unity": "2022.3"
+}

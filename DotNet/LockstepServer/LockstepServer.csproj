@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Txy.FixedMath\Txy.FixedMath.csproj" />
+    <Compile Include="..\..\Assets\Demos\02_FixedLockstep\Shared\FlightReplay.cs" />
+  </ItemGroup>
+</Project>
