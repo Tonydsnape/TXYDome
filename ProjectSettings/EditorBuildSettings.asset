@@ -11,4 +11,19 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Demos/02_FixedLockstep/FixedLockstep.unity
     guid: 25b6ceea85ec43b2a1b207f626c4c89e
+  - enabled: 1
+    path: Assets/Demos/03_ArcLength/ArcLength.unity
+    guid: 6b78a05c63a14b87884681158c986c03
+  - enabled: 1
+    path: Assets/Demos/04_BoatSnapshots/BoatSnapshots.unity
+    guid: 6b78a05c63a14b87884681158c986c04
+  - enabled: 1
+    path: Assets/Demos/05_VoxelColumns/VoxelColumns.unity
+    guid: 6b78a05c63a14b87884681158c986c05
+  - enabled: 1
+    path: Assets/Demos/06_AthleteKit/AthleteKit.unity
+    guid: 427bec7059254ffe9e65a734cf1268ad
+  - enabled: 1
+    path: Assets/Demos/07_CalderaStream/CalderaStream.unity
+    guid: a73a65e74204418abde0312dc75c01be
   m_configObjects: {}
