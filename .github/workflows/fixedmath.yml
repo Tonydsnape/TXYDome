@@ -1,0 +1,32 @@
+name: Fixed math conformance
+on:
+  push:
+    paths:
+      - 'Packages/com.txydome.fixedmath/**'
+      - 'DotNet/**'
+      - 'Assets/Demos/02_FixedLockstep/Shared/**'
+      - 'Assets/Demos/02_FixedLockstep/Golden.sha256.txt'
+      - '.github/workflows/fixedmath.yml'
+  pull_request:
+    paths:
+      - 'Packages/com.txydome.fixedmath/**'
+      - 'DotNet/**'
+      - 'Assets/Demos/02_FixedLockstep/Shared/**'
+      - 'Assets/Demos/02_FixedLockstep/Golden.sha256.txt'
+      - '.github/workflows/fixedmath.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - run: dotnet run --project DotNet/FixedMath.Checks -c Release
+      - run: dotnet run --project DotNet/LockstepServer -c Release -- server.fxr
+      - run: dotnet pack DotNet/Txy.FixedMath -c Release
