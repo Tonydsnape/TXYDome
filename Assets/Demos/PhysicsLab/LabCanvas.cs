@@ -12,7 +12,9 @@ namespace TXYDome.PhysicsLab
         Matrix4x4 matrix;
         Color tint;
 
-        public void Begin(string chapter, string title)
+        public void Begin(string chapter, string title) => Begin(chapter, title, "FIELD NOTES    /    GAME PHYSICS");
+
+        public void Begin(string chapter, string title, string series)
         {
             if (style == null) style = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleLeft, padding = new RectOffset() };
             matrix = GUI.matrix;
@@ -21,7 +23,7 @@ namespace TXYDome.PhysicsLab
             float s = Mathf.Min(safe.width / 880f, safe.height / 500f);
             GUI.matrix = Matrix4x4.TRS(new Vector3(safe.center.x - 440 * s, Screen.height - safe.center.y - 250 * s), Quaternion.identity, new Vector3(s, s, 1));
             Fill(0, 0, 880, 500, Ink);
-            Text(24, 9, 240, 22, "FIELD NOTES    /    GAME PHYSICS", 13, Mint);
+            Text(24, 9, 240, 22, series, 13, Mint);
             Text(265, 9, 100, 22, chapter, 13, Mint);
             Text(24, 32, 832, 40, title, 30, Paper, true);
         }
