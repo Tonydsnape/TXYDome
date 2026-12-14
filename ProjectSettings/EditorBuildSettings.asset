@@ -35,4 +35,46 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Demos/10_RealmTicks/RealmTicks.unity
     guid: 10ca9e9c2b9d4839837d6a57d8eb31f3
+  - enabled: 1
+    path: Assets/Demos/14_FrameTrace/FrameTrace.unity
+    guid: 2577d5929f374dd48d859d5614eb16b2
+  - enabled: 1
+    path: Assets/Demos/15_SymbolTiming/SymbolTiming.unity
+    guid: 8446390774924921995e6f89119108f3
+  - enabled: 1
+    path: Assets/Demos/VolumeII/10_QueryProbes/QueryProbes.unity
+    guid: caf7f35b1756dc043966540b32394edc
+  - enabled: 1
+    path: Assets/Demos/VolumeII/11_Traversal/Traversal.unity
+    guid: af3c7554bee8cba49b153049a2e9698a
+  - enabled: 1
+    path: Assets/Demos/VolumeII/09_TripodGait/TripodGait.unity
+    guid: a7de79b3a08b131479342c3537277406
+  - enabled: 1
+    path: Assets/Demos/VolumeII/14_MeshResidency/MeshResidency.unity
+    guid: 6c21db55ef1e46ad81b9030c798f4a8f
+  - enabled: 1
+    path: Assets/Demos/VolumeII/13_SceneComplexity/SceneComplexity.unity
+    guid: a349edd0ff054daeb43d88fc7948631a
+  - enabled: 1
+    path: Assets/Demos/VolumeII/21_RiverReach/RiverReach.unity
+    guid: f4f322d5c24a4476bc7edab2eea1581c
+  - enabled: 1
+    path: Assets/Demos/VolumeII/05_AreaLight/AreaLight.unity
+    guid: e06fcc64e93b4114a669a1331421c836
+  - enabled: 1
+    path: Assets/Demos/VolumeII/03_RacingTuner/RacingTuner.unity
+    guid: c6a787fb7324435fb43824512861150d
+  - enabled: 1
+    path: Assets/Demos/VolumeIII/02_GridSight/GridSight.unity
+    guid: 495bb8b84582457eaed07a2723a45e20
+  - enabled: 1
+    path: Assets/Demos/VolumeIII/01_MovePreview/MovePreview.unity
+    guid: c2900753775244c2b9c84cc88fe26e40
+  - enabled: 1
+    path: Assets/Demos/VolumeIII/12_LightmapSeams/LightmapSeams.unity
+    guid: 6ac22f2af5a94ed490fe5ed5583b8f52
+  - enabled: 1
+    path: Assets/Demos/VolumeIII/15_TerrainBlend/TerrainBlend.unity
+    guid: c944d97efc4b42c8899e7f883118731d
   m_configObjects: {}

@@ -1,0 +1,24 @@
+#pragma kernel Repair
+
+struct Pair { int2 a, b, stepA, stepB; };
+StructuredBuffer<Pair> _Pairs;
+Texture2D<float4> _Source;
+RWTexture2D<float4> _Result;
+int _Count, _Band;
+
+[numthreads(64, 1, 1)]
+void Repair(uint id : SV_DispatchThreadID)
+{
+    if (id >= (uint)_Count) return;
+    Pair p = _Pairs[id];
+    // 从同一份未修复输入读两侧边界；各加相反的半差，边界会聚到均值。
+    float3 delta = (_Source[p.b].rgb - _Source[p.a].rgb) * .5;
+    for (int j = 0; j < _Band; ++j)
+    {
+        // 只衰减边界的校正量，不平均带内像素；条带外保留原始拷贝。
+        float w = 1.0 - smoothstep(0.0, (float)_Band, (float)j);
+        int2 a = p.a + j*p.stepA, b = p.b + j*p.stepB;
+        _Result[a] = float4(_Source[a].rgb + w*delta, _Source[a].a);
+        _Result[b] = float4(_Source[b].rgb - w*delta, _Source[b].a);
+    }
+}
